@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PassiveDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/passive_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "amount"
+icon = "icon_twin"
+name = "Twin Wicks"
+desc = "+1 projectile / moth / strike"
+stat = "amount"
+per_level = 1.0
+max_level = 2
+color = Color(0.706, 0.973, 0.784, 1)

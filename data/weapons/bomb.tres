@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/weapons/hellfire.tres" id="2_r"]
+
+[resource]
+script = ExtResource("1_s")
+id = "bomb"
+icon = "flask"
+name = "Oil Flask"
+desc = "Throws a flask that bursts into flame."
+behavior = "bomb"
+color = Color(1.000, 0.416, 0.239, 1)
+max_level = 8
+damage = 22.0
+cooldown = 2.8
+count = 1.0
+speed = 1.0
+area = 1.0
+duration = 0.0
+level_mods = [{"damage": 8.0}, {"area": 0.2}, {"count": 1.0}, {"damage": 10.0}, {"cooldown": -0.4}, {"area": 0.25}, {"count": 1.0}]
+level_desc = PackedStringArray("Damage +8", "Bigger burst", "+1 flask", "Damage +10", "Throws faster", "Bigger burst", "+1 flask")
+evolve_with = "max_hp"
+evolution = ExtResource("2_r")

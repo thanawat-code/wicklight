@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "shade"
+name = "Shade"
+behavior = "chase"
+radius = 14.0
+speed = 105.0
+hp_mul = 1.0
+damage_mul = 1.0
+xp = 1
+body = Color(0.416, 0.310, 0.878, 1)
+rim = Color(0.165, 0.114, 0.400, 1)

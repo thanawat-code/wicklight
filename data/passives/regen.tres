@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PassiveDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/passive_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "regen"
+icon = "icon_mend"
+name = "Ember Mend"
+desc = "Regenerate +0.5 HP/s"
+stat = "regen"
+per_level = 0.5
+max_level = 5
+color = Color(0.792, 1.000, 0.749, 1)

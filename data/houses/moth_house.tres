@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HouseDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/house_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "moth_house"
+name = "Moth House"
+keeper = "the moth keeper"
+desc = "Pickup range +12%"
+stat = "magnet"
+per_level = 0.12
+max_level = 5
+costs = PackedInt32Array(30, 70, 130, 210, 320)
+icon = "moth"
+roof = 3

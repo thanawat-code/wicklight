@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "hearthfire"
+icon = "icon_aura"
+name = "Hearthfire"
+desc = "A wide blaze that heals you as it burns."
+behavior = "aura"
+color = Color(1.000, 0.604, 0.290, 1)
+max_level = 1
+is_evolution = true
+damage = 15.0
+cooldown = 0.45
+area = 1.9

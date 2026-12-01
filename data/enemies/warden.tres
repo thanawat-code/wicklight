@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "warden"
+name = "Hollow Warden"
+behavior = "boss"
+radius = 42.0
+speed = 62.0
+hp_mul = 120.0
+damage_mul = 1.6
+xp = 60
+knockback = 0.0
+body = Color(0.239, 0.169, 0.420, 1)
+rim = Color(0.071, 0.039, 0.141, 1)
+burst_count = 12
+summon_count = 10
+attack_every = 4.0

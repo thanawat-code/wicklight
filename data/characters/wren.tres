@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CharacterDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "wren"
+name = "Wren the Scout"
+desc = "Fast but fragile. Starts with Crescent."
+sprite = "wren"
+start_weapon = "boomerang"
+hp_mul = 0.8
+speed_mul = 1.15
+cost = 250

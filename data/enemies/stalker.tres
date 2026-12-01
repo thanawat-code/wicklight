@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "stalker"
+name = "Stalker"
+behavior = "dash"
+radius = 15.0
+speed = 85.0
+hp_mul = 1.8
+damage_mul = 1.3
+xp = 2
+knockback = 0.7
+body = Color(0.878, 0.690, 0.310, 1)
+rim = Color(0.353, 0.239, 0.047, 1)

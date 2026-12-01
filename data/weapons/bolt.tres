@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/weapons/sunlance.tres" id="2_r"]
+
+[resource]
+script = ExtResource("1_s")
+id = "bolt"
+icon = "icon_bolt"
+name = "Lantern Bolt"
+desc = "Fires a bolt of light at the nearest enemy."
+behavior = "bolt"
+color = Color(1.000, 0.827, 0.420, 1)
+max_level = 8
+damage = 10.0
+cooldown = 0.85
+count = 1.0
+pierce = 1.0
+speed = 560.0
+area = 1.0
+level_mods = [{"count": 1.0}, {"damage": 5.0}, {"pierce": 1.0}, {"count": 1.0}, {"damage": 5.0}, {"cooldown": -0.15}, {"count": 1.0, "pierce": 1.0}]
+level_desc = PackedStringArray("+1 bolt", "Damage +5", "Pierce +1", "+1 bolt", "Damage +5", "Fire faster", "+1 bolt, pierce +1")
+evolve_with = "cooldown"
+evolution = ExtResource("2_r")

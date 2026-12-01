@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CharacterDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "keeper"
+name = "Lantern Keeper"
+desc = "Balanced. Starts with Lantern Bolt."
+sprite = "keeper"
+start_weapon = "bolt"
+hp_mul = 1.0
+speed_mul = 1.0
+cost = 0

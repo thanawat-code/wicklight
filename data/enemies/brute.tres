@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "brute"
+name = "Brute"
+behavior = "chase"
+radius = 22.0
+speed = 72.0
+hp_mul = 4.0
+damage_mul = 1.6
+xp = 4
+knockback = 0.4
+body = Color(0.722, 0.200, 0.431, 1)
+rim = Color(0.290, 0.059, 0.173, 1)

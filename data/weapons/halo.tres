@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "halo"
+icon = "moth"
+name = "Halo of Moths"
+desc = "A never-ending storm of moths."
+behavior = "orbit"
+color = Color(0.624, 0.906, 1.000, 1)
+max_level = 1
+is_evolution = true
+damage = 20.0
+cooldown = 1.0
+count = 7.0
+speed = 4.6
+area = 1.5
+duration = 0.0

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/weapons/twin_moon.tres" id="2_r"]
+
+[resource]
+script = ExtResource("1_s")
+id = "boomerang"
+icon = "icon_crescent"
+name = "Crescent"
+desc = "A crescent blade that flies out and comes back."
+behavior = "boomerang"
+color = Color(0.902, 0.941, 1.000, 1)
+max_level = 8
+damage = 13.0
+cooldown = 2.0
+count = 1.0
+pierce = 999.0
+speed = 560.0
+area = 1.0
+level_mods = [{"damage": 6.0}, {"count": 1.0}, {"area": 0.25}, {"speed": 120.0}, {"count": 1.0}, {"damage": 8.0}, {"cooldown": -0.4}]
+level_desc = PackedStringArray("Damage +6", "+1 crescent", "Bigger blade", "Flies farther", "+1 crescent", "Damage +8", "Throws faster")
+evolve_with = "amount"
+evolution = ExtResource("2_r")

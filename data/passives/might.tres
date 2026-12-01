@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PassiveDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/passive_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "might"
+icon = "icon_might"
+name = "Ember Heart"
+desc = "Damage +10%"
+stat = "might"
+per_level = 0.1
+max_level = 5
+color = Color(1.000, 0.420, 0.420, 1)

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PassiveDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/passive_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "area"
+icon = "icon_area"
+name = "Wide Glow"
+desc = "Attack size +10%"
+stat = "area"
+per_level = 0.1
+max_level = 5
+color = Color(1.000, 0.702, 0.278, 1)

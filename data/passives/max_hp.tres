@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PassiveDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/passive_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "max_hp"
+icon = "icon_heart"
+name = "Warm Heart"
+desc = "Max HP +20"
+stat = "max_hp"
+per_level = 20.0
+max_level = 5
+color = Color(1.000, 0.561, 0.671, 1)

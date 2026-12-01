@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "mother"
+name = "Night Mother"
+behavior = "boss"
+radius = 46.0
+speed = 70.0
+hp_mul = 260.0
+damage_mul = 2.0
+xp = 150
+knockback = 0.0
+body = Color(0.420, 0.114, 0.227, 1)
+rim = Color(0.133, 0.024, 0.059, 1)
+burst_count = 24
+summon_count = 16
+attack_every = 3.2

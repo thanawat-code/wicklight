@@ -1,0 +1,80 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/ground.gd" id="2_ground"]
+[ext_resource type="Script" path="res://scripts/gems.gd" id="3_gems"]
+[ext_resource type="Script" path="res://scripts/enemies.gd" id="4_enemies"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="5_player"]
+[ext_resource type="Script" path="res://scripts/shots.gd" id="6_shots"]
+[ext_resource type="Script" path="res://scripts/fx.gd" id="7_fx"]
+[ext_resource type="Script" path="res://scripts/hud.gd" id="8_hud"]
+[ext_resource type="Shader" path="res://shaders/darkness.gdshader" id="9_dark"]
+[ext_resource type="Script" path="res://scripts/weapons.gd" id="10_weapons"]
+[ext_resource type="Script" path="res://scripts/hazards.gd" id="11_hazards"]
+[ext_resource type="Script" path="res://scripts/eyes.gd" id="12_eyes"]
+[ext_resource type="Script" path="res://scripts/braziers.gd" id="13_braziers"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dark"]
+shader = ExtResource("9_dark")
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="Ground" type="Node2D" parent="."]
+script = ExtResource("2_ground")
+
+[node name="Braziers" type="Node2D" parent="."]
+script = ExtResource("13_braziers")
+
+[node name="Gems" type="Node2D" parent="."]
+script = ExtResource("3_gems")
+
+[node name="Enemies" type="Node2D" parent="."]
+script = ExtResource("4_enemies")
+
+[node name="Weapons" type="Node2D" parent="."]
+script = ExtResource("10_weapons")
+
+[node name="Player" type="Node2D" parent="."]
+script = ExtResource("5_player")
+
+[node name="Shots" type="Node2D" parent="."]
+script = ExtResource("6_shots")
+
+[node name="Hazards" type="Node2D" parent="."]
+script = ExtResource("11_hazards")
+
+[node name="Fx" type="Node2D" parent="."]
+script = ExtResource("7_fx")
+
+[node name="Camera" type="Camera2D" parent="."]
+
+[node name="Dark" type="CanvasLayer" parent="."]
+
+[node name="Shade" type="ColorRect" parent="Dark"]
+material = SubResource("ShaderMaterial_dark")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Glow" type="CanvasLayer" parent="."]
+follow_viewport_enabled = true
+
+[node name="Eyes" type="Node2D" parent="Glow"]
+script = ExtResource("12_eyes")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="HUDDraw" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("8_hud")

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/weapons/halo.tres" id="2_r"]
+
+[resource]
+script = ExtResource("1_s")
+id = "orbit"
+icon = "moth"
+name = "Moth Ring"
+desc = "Glowing moths circle you, striking what they touch."
+behavior = "orbit"
+color = Color(0.624, 0.906, 1.000, 1)
+max_level = 8
+damage = 9.0
+cooldown = 3.2
+count = 2.0
+speed = 3.6
+area = 1.0
+duration = 3.0
+level_mods = [{"count": 1.0}, {"damage": 4.0}, {"area": 0.25}, {"duration": 1.0}, {"count": 1.0}, {"damage": 5.0}, {"count": 1.0, "speed": 1.0}]
+level_desc = PackedStringArray("+1 moth", "Damage +4", "Wider ring", "Lasts 1 s longer", "+1 moth", "Damage +5", "+1 moth, spin faster")
+evolve_with = "area"
+evolution = ExtResource("2_r")

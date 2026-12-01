@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CharacterDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "bram"
+name = "Old Bram"
+desc = "Tough and slow. Starts with Oil Flask."
+sprite = "bram"
+start_weapon = "bomb"
+hp_mul = 1.35
+speed_mul = 0.9
+cost = 500

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HouseDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/house_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "oil_press"
+name = "Oil Press"
+keeper = "the lamplighter"
+desc = "Lantern burns 8% slower"
+stat = "drain"
+per_level = 0.08
+max_level = 5
+costs = PackedInt32Array(50, 110, 190, 300, 450)
+icon = "flask"
+roof = 2

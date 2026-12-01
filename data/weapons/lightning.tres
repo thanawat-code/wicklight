@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/weapons/thunder.tres" id="2_r"]
+
+[resource]
+script = ExtResource("1_s")
+id = "lightning"
+icon = "icon_lightning"
+name = "Static Spark"
+desc = "Lightning strikes random enemies nearby."
+behavior = "lightning"
+color = Color(0.784, 0.714, 1.000, 1)
+max_level = 8
+damage = 16.0
+cooldown = 2.2
+count = 2.0
+area = 1.0
+level_mods = [{"count": 1.0}, {"damage": 8.0}, {"area": 0.3}, {"count": 1.0}, {"cooldown": -0.3}, {"damage": 10.0}, {"count": 2.0}]
+level_desc = PackedStringArray("+1 strike", "Damage +8", "Bigger blast", "+1 strike", "Strikes more often", "Damage +10", "+2 strikes")
+evolve_with = "might"
+evolution = ExtResource("2_r")

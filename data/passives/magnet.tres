@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PassiveDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/passive_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "magnet"
+icon = "icon_magnet"
+name = "Moth Call"
+desc = "Pickup range +30%"
+stat = "magnet"
+per_level = 0.3
+max_level = 5
+color = Color(0.627, 0.769, 1.000, 1)

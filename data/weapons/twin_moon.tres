@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+id = "twin_moon"
+icon = "icon_crescent"
+name = "Twin Moon"
+desc = "Crescents fly out in every direction."
+behavior = "boomerang"
+color = Color(0.902, 0.941, 1.000, 1)
+max_level = 1
+is_evolution = true
+damage = 28.0
+cooldown = 1.3
+count = 6.0
+pierce = 999.0
+speed = 720.0
+area = 1.5

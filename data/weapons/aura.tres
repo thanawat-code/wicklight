@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_def.gd" id="1_s"]
+[ext_resource type="Resource" path="res://data/weapons/hearthfire.tres" id="2_r"]
+
+[resource]
+script = ExtResource("1_s")
+id = "aura"
+icon = "icon_aura"
+name = "Warm Glow"
+desc = "Burns every enemy close to you."
+behavior = "aura"
+color = Color(1.000, 0.604, 0.290, 1)
+max_level = 8
+damage = 5.0
+cooldown = 0.6
+area = 1.0
+level_mods = [{"area": 0.15}, {"damage": 3.0}, {"cooldown": -0.06}, {"area": 0.15}, {"damage": 3.0}, {"area": 0.2}, {"damage": 4.0, "cooldown": -0.06}]
+level_desc = PackedStringArray("Wider glow", "Damage +3", "Burns faster", "Wider glow", "Damage +3", "Wider glow", "Damage +4, burns faster")
+evolve_with = "regen"
+evolution = ExtResource("2_r")
